@@ -8,7 +8,7 @@ elevator-wire = { version = "0.1.0", path = "../elevator-wire", features = ["sch
 schemars = "1.2.3"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
-jsonschema = { version = "0.61.2", default-features = false }
+jsonschema = { version = "0.63.2", default-features = false }
 
 [lints]
 workspace = true
